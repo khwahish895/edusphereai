@@ -1,0 +1,8 @@
+{
+  "name": "EduSphere AI - Advanced Smart LMS",
+  "description": "A high-performance Learning Management System featuring AI-driven tutoring, real-time analytics dashboards for Students, Instructors, and Admins, and automated certificate generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
